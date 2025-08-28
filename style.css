@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+
+.navbar{
+  height: 70px; 
+}
+
+.fa-user-plus{
+    margin-left: 10px;
+}
+
+.nn{
+    padding: 27px 10px 25px;
+}
+
+.nn>i{
+    color: whitesmoke;
+}
+
+.nn:hover{
+    background-color: gray;
+    
+}
+
